@@ -1,6 +1,6 @@
-# TCP Flow Analyzer (analysis_pcap_tcp.py)
+# TCP Flow Analyzer
 
-A Python program that analyzes a PCAP file and characterizes the TCP flows 
+analysis_pcap_tcp.py analyzes a PCAP file and characterizes the TCP flows 
 contained within it. The script parses Ethernet, IP, and TCP headers manually 
 (using `dpkt` only to read raw packets from the capture file) and reports 
 flow-level statistics: sequence/ack/window info, sender throughput, estimated 
